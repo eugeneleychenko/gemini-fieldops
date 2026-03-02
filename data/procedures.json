@@ -1,0 +1,337 @@
+{
+  "procedures": {
+    "HVAC-AHU-001": {
+      "name": "Air Handling Unit — Filter Replacement",
+      "category": "HVAC",
+      "estimated_time": "30 minutes",
+      "safety_rating": "low",
+      "ppe_required": ["safety glasses", "dust mask", "gloves"],
+      "tools_required": ["flathead screwdriver", "replacement filters (MERV-13)"],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Power down the AHU at the local disconnect switch. Verify with a lockout/tagout (LOTO) procedure. Confirm zero energy state.",
+          "warning": null,
+          "checkpoint": "LOTO applied and verified"
+        },
+        {
+          "step": 2,
+          "action": "Put on safety glasses, dust mask, and gloves before opening the filter compartment.",
+          "warning": "Filters may contain accumulated dust, allergens, and biological material.",
+          "checkpoint": "PPE donned"
+        },
+        {
+          "step": 3,
+          "action": "Open the filter access panel by releasing the four quarter-turn latches. Set the panel aside.",
+          "warning": null,
+          "checkpoint": "Access panel open"
+        },
+        {
+          "step": 4,
+          "action": "Slide out the old filter carefully, keeping it level to prevent debris from falling into the air stream. Note the airflow direction arrow on the filter frame.",
+          "warning": null,
+          "checkpoint": "Old filter removed"
+        },
+        {
+          "step": 5,
+          "action": "Place the old filter in a heavy-duty plastic bag immediately and seal it. Note the filter's condition for your report.",
+          "warning": null,
+          "checkpoint": "Old filter bagged and sealed"
+        },
+        {
+          "step": 6,
+          "action": "Insert the new MERV-13 filter with the airflow direction arrow pointing in the correct direction (same as the arrow printed on the unit housing). The filter should seat firmly with no gaps.",
+          "warning": "A filter installed backwards will reduce efficiency by 40% and may damage the unit.",
+          "checkpoint": "New filter installed, airflow direction confirmed"
+        },
+        {
+          "step": 7,
+          "action": "Close and latch the access panel securely. Remove LOTO devices and restore power to the AHU.",
+          "warning": null,
+          "checkpoint": "Panel closed, power restored"
+        },
+        {
+          "step": 8,
+          "action": "Observe the unit for 2-3 minutes. Listen for unusual sounds. Check that the status LED shows green.",
+          "warning": null,
+          "checkpoint": "Unit operating normally"
+        }
+      ]
+    },
+    "PUMP-CENT-002": {
+      "name": "Centrifugal Pump — Mechanical Seal Replacement",
+      "category": "Fluid Systems",
+      "estimated_time": "90 minutes",
+      "safety_rating": "medium",
+      "ppe_required": ["safety glasses", "chemical-resistant gloves", "steel-toed boots"],
+      "tools_required": ["adjustable wrench", "torque wrench", "seal puller", "replacement mechanical seal kit"],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Isolate the pump by closing the inlet and outlet isolation valves. Apply LOTO to the pump motor at the MCC.",
+          "warning": "Do not proceed without confirming system pressure is zero.",
+          "checkpoint": "Pump isolated, LOTO applied, zero pressure confirmed"
+        },
+        {
+          "step": 2,
+          "action": "Drain the pump casing using the drain plug at the bottom. Allow all fluid to drain into an appropriate container.",
+          "warning": "Use appropriate containment for hazardous fluids.",
+          "checkpoint": "Casing drained"
+        },
+        {
+          "step": 3,
+          "action": "Remove the coupling guard and disconnect the flexible coupling from the pump shaft.",
+          "warning": null,
+          "checkpoint": "Coupling disconnected"
+        },
+        {
+          "step": 4,
+          "action": "Remove the pump casing bolts (typically 8 bolts, M12) using a wrench. Carefully separate the casing halves.",
+          "warning": "Casing may be heavy — use assistance or a hoist as needed.",
+          "checkpoint": "Casing separated"
+        },
+        {
+          "step": 5,
+          "action": "Remove the impeller by unscrewing the impeller nut (left-hand thread on most centrifugal pumps). Keep the key and shims for reinstallation.",
+          "warning": "Impeller nut is LEFT-HAND thread — turn clockwise to loosen.",
+          "checkpoint": "Impeller removed"
+        },
+        {
+          "step": 6,
+          "action": "Use the seal puller to remove the worn mechanical seal assembly from the shaft. Clean the shaft and seal housing bore thoroughly.",
+          "warning": "Inspect the shaft for scoring or grooves. Replace the shaft if grooves exceed 0.5mm depth.",
+          "checkpoint": "Old seal removed, shaft inspected"
+        },
+        {
+          "step": 7,
+          "action": "Lubricate the new seal O-rings with clean process fluid or compatible lubricant. Slide the rotating element onto the shaft using the sleeve provided in the kit. Do not touch the seal faces.",
+          "warning": "Even trace contamination of seal faces will cause early failure. Handle with lint-free gloves.",
+          "checkpoint": "New seal rotating element installed"
+        },
+        {
+          "step": 8,
+          "action": "Install the stationary seat into the seal housing bore using a clean push tool. Ensure it seats squarely.",
+          "warning": null,
+          "checkpoint": "Stationary seat installed"
+        },
+        {
+          "step": 9,
+          "action": "Reassemble the impeller, casing, and coupling in reverse order. Torque casing bolts to 45 Nm in a cross pattern.",
+          "warning": null,
+          "checkpoint": "Pump reassembled, torque applied"
+        },
+        {
+          "step": 10,
+          "action": "Remove LOTO, slowly open inlet valve, vent air from casing, then slowly open outlet valve. Restore motor power and observe for leaks.",
+          "warning": "Check seal area immediately after startup. A slight weeping (1 drop/minute) is acceptable during initial run-in. Steady dripping is not.",
+          "checkpoint": "Pump running, no significant leaks"
+        }
+      ]
+    },
+    "ELEC-PANEL-003": {
+      "name": "Electrical Panel — Circuit Breaker Replacement",
+      "category": "Electrical",
+      "estimated_time": "45 minutes",
+      "safety_rating": "high",
+      "ppe_required": ["arc flash rated PPE (Category 2 minimum)", "insulated gloves (Class 00 minimum)", "arc flash face shield", "safety glasses"],
+      "tools_required": ["insulated screwdrivers", "non-contact voltage tester", "torque screwdriver", "replacement circuit breaker"],
+      "steps": [
+        {
+          "step": 1,
+          "action": "STOP. Perform an arc flash risk assessment. Verify the panel's arc flash label. Ensure you have Category 2 (minimum) arc flash PPE rated for the available fault current.",
+          "warning": "ARC FLASH HAZARD. Failure to use appropriate PPE can result in severe burns or death.",
+          "checkpoint": "Arc flash assessment complete, correct PPE on"
+        },
+        {
+          "step": 2,
+          "action": "Notify affected personnel and systems that power will be interrupted. Turn off all loads on the affected breaker before replacing it.",
+          "warning": null,
+          "checkpoint": "Loads de-energized, personnel notified"
+        },
+        {
+          "step": 3,
+          "action": "Open the panel door. Use the non-contact voltage tester to verify that the main bus is energized. Do not touch bus bars.",
+          "warning": "The main bus remains ENERGIZED throughout this procedure.",
+          "checkpoint": "Panel status confirmed with tester"
+        },
+        {
+          "step": 4,
+          "action": "Turn off the breaker to be replaced. Confirm the breaker handle is in the OFF position.",
+          "warning": null,
+          "checkpoint": "Breaker in OFF position"
+        },
+        {
+          "step": 5,
+          "action": "Remove the panel cover plate to access the breaker. Loosen the load wire terminal screw on the breaker and remove the wire. Tag the wire.",
+          "warning": "Work with one hand only when near energized bus. Keep your other hand away from the panel.",
+          "checkpoint": "Load wire removed and tagged"
+        },
+        {
+          "step": 6,
+          "action": "Grasp the breaker firmly and pull it straight out from the bus clip. It will require firm, steady pressure.",
+          "warning": null,
+          "checkpoint": "Old breaker removed"
+        },
+        {
+          "step": 7,
+          "action": "Verify the replacement breaker matches: same amperage, voltage rating, and manufacturer (or approved equivalent). Check the line listing.",
+          "warning": "An incorrect breaker can cause overloads, fires, or equipment damage.",
+          "checkpoint": "Replacement breaker verified"
+        },
+        {
+          "step": 8,
+          "action": "Ensure replacement breaker is in OFF position. Align it with the bus clip and push firmly until it snaps into place.",
+          "warning": null,
+          "checkpoint": "New breaker snapped in"
+        },
+        {
+          "step": 9,
+          "action": "Reattach the load wire to the breaker terminal. Torque the terminal screw to the value on the breaker label (typically 20-25 in-lb for 20A breakers).",
+          "warning": "Under-torqued connections cause arcing and fires. Use a torque screwdriver.",
+          "checkpoint": "Wire torqued to spec"
+        },
+        {
+          "step": 10,
+          "action": "Replace the panel cover. Turn the new breaker ON. Restore power to loads and verify normal operation.",
+          "warning": null,
+          "checkpoint": "Panel closed, breaker on, loads verified"
+        }
+      ]
+    },
+    "CONV-BELT-004": {
+      "name": "Conveyor Belt — Belt Tracking and Tension Adjustment",
+      "category": "Material Handling",
+      "estimated_time": "60 minutes",
+      "safety_rating": "medium",
+      "ppe_required": ["safety glasses", "gloves", "steel-toed boots"],
+      "tools_required": ["tape measure", "wrench set", "chalk or marking tape"],
+      "steps": [
+        {
+          "step": 1,
+          "action": "LOTO the conveyor drive at the motor starter. Verify zero energy.",
+          "warning": "Never adjust a running conveyor. Entanglement hazard.",
+          "checkpoint": "Conveyor LOTO applied"
+        },
+        {
+          "step": 2,
+          "action": "Inspect the belt for wear, tears, or splice damage. If the belt is damaged, stop and escalate to belt replacement procedure CONV-BELT-005.",
+          "warning": null,
+          "checkpoint": "Belt condition acceptable"
+        },
+        {
+          "step": 3,
+          "action": "Measure the belt tension by pressing firmly on the center of the belt span. Deflection should be 1% of the span length (e.g., 10mm for a 1m span).",
+          "warning": null,
+          "checkpoint": "Belt tension measured"
+        },
+        {
+          "step": 4,
+          "action": "If tension is insufficient, locate the take-up assembly (typically at the tail end). Loosen the take-up frame lock bolts.",
+          "warning": null,
+          "checkpoint": "Lock bolts loosened"
+        },
+        {
+          "step": 5,
+          "action": "Adjust the take-up screws equally on both sides (same number of turns each side) to increase tension. Re-measure deflection after each adjustment.",
+          "warning": "Over-tensioning damages bearings and reduces belt life. Do not exceed the 1% deflection spec.",
+          "checkpoint": "Tension at specification"
+        },
+        {
+          "step": 6,
+          "action": "To correct belt tracking (belt drifting to one side), observe which side the belt drifts toward. Adjust the tail pulley: advance the side the belt drifts toward (loosen one side, tighten the other) by a quarter-turn at a time.",
+          "warning": "Make only small adjustments. Belt tracking corrections take several meters of belt travel to show effect.",
+          "checkpoint": "Tracking adjustment made"
+        },
+        {
+          "step": 7,
+          "action": "Tighten all lock bolts on the take-up frame. Remove LOTO and run the conveyor at slow speed (jog mode) for 2 minutes while observing belt tracking.",
+          "warning": "Keep hands and clothing away from moving belt and pulleys.",
+          "checkpoint": "Belt running centered, no drift"
+        },
+        {
+          "step": 8,
+          "action": "If tracking is still off, LOTO again and repeat step 6 with a quarter-turn correction in the same direction. Up to 3 iterations may be needed.",
+          "warning": null,
+          "checkpoint": "Belt tracking confirmed satisfactory"
+        }
+      ]
+    },
+    "COMP-RECIP-005": {
+      "name": "Reciprocating Compressor — Valve Inspection",
+      "category": "Compressed Air",
+      "estimated_time": "120 minutes",
+      "safety_rating": "high",
+      "ppe_required": ["safety glasses", "hearing protection", "gloves", "steel-toed boots"],
+      "tools_required": ["torque wrench", "valve seat puller", "feeler gauge", "replacement valve plates"],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Shut down the compressor at the control panel. Apply LOTO to both the motor starter AND the compressor unloader solenoid. Vent all pressure from the system to zero PSI.",
+          "warning": "Compressed air stored in system piping is a stored energy hazard. Do not open any component until pressure gauge reads ZERO.",
+          "checkpoint": "LOTO applied, system at zero pressure"
+        },
+        {
+          "step": 2,
+          "action": "Allow the compressor to cool for at least 30 minutes if it was recently running. Cylinder head temperatures can exceed 150°C.",
+          "warning": "Burn hazard. Test temperature with an IR thermometer before touching any surface.",
+          "checkpoint": "Compressor cooled, surface temperature < 40°C"
+        },
+        {
+          "step": 3,
+          "action": "Remove the cylinder head bolts in a cross pattern. Carefully lift the head and set it on a clean workbench. Do not damage the gasket seating surface.",
+          "warning": null,
+          "checkpoint": "Head removed"
+        },
+        {
+          "step": 4,
+          "action": "Inspect the discharge valve plate for cracks, carbon buildup, or deformation. Use a feeler gauge — maximum flatness deviation is 0.05mm.",
+          "warning": null,
+          "checkpoint": "Discharge valve inspected"
+        },
+        {
+          "step": 5,
+          "action": "Inspect the suction valve assembly in the same manner. Check the spring for fatigue (compare to new spring length from parts catalog).",
+          "warning": null,
+          "checkpoint": "Suction valve inspected"
+        },
+        {
+          "step": 6,
+          "action": "Replace any valve plate that shows cracking, has flatness deviation > 0.05mm, or has visible wear grooves. Install new valve plates dry (no sealant).",
+          "warning": null,
+          "checkpoint": "Valves replaced as needed"
+        },
+        {
+          "step": 7,
+          "action": "Install a new head gasket. Do not reuse gaskets. Reinstall the cylinder head and torque bolts to 65 Nm in a cross pattern (3 stages: 20, 45, 65 Nm).",
+          "warning": "Torquing in stages prevents head warping.",
+          "checkpoint": "Head reinstalled and torqued"
+        },
+        {
+          "step": 8,
+          "action": "Remove LOTO. Restore power and bring the compressor online slowly. Monitor discharge pressure, temperature, and listen for unusual valve noise (knocking = valve problem).",
+          "warning": null,
+          "checkpoint": "Compressor running normally, pressure building correctly"
+        }
+      ]
+    }
+  },
+  "equipment_aliases": {
+    "air handler": "HVAC-AHU-001",
+    "ahu": "HVAC-AHU-001",
+    "hvac unit": "HVAC-AHU-001",
+    "filter": "HVAC-AHU-001",
+    "pump": "PUMP-CENT-002",
+    "centrifugal pump": "PUMP-CENT-002",
+    "mechanical seal": "PUMP-CENT-002",
+    "electrical panel": "ELEC-PANEL-003",
+    "breaker": "ELEC-PANEL-003",
+    "circuit breaker": "ELEC-PANEL-003",
+    "panel": "ELEC-PANEL-003",
+    "conveyor": "CONV-BELT-004",
+    "belt": "CONV-BELT-004",
+    "conveyor belt": "CONV-BELT-004",
+    "compressor": "COMP-RECIP-005",
+    "air compressor": "COMP-RECIP-005",
+    "reciprocating compressor": "COMP-RECIP-005"
+  }
+}
