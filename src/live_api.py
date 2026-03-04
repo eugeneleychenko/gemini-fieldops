@@ -27,7 +27,7 @@ logger = logging.getLogger(__name__)
 # ---------------------------------------------------------------------------
 # Constants
 # ---------------------------------------------------------------------------
-GEMINI_MODEL = "gemini-live-2.5-flash-native-audio"
+GEMINI_MODEL = "models/gemini-2.5-flash-native-audio-latest"
 AUDIO_SAMPLE_RATE_IN = 16000    # mic input to API
 AUDIO_SAMPLE_RATE_OUT = 24000   # API output to speaker
 VIDEO_FPS = 1
